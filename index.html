@@ -2,34 +2,46 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="referrer" content="no-referrer">
-    <title>Department of School Education & Samagra Shiksha — Ananthapuramu District</title>
+    <title>Department of School Education &amp; Samagra Shiksha — Ananthapuramu District</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
+        html {
+            scroll-behavior: smooth;
+            -webkit-text-size-adjust: 100%;
+        }
         body {
             font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            overflow-x: hidden;
+        }
+        a, button, input {
+            touch-action: manipulation;
+            -webkit-tap-highlight-color: transparent;
         }
     </style>
 </head>
-<body class="min-h-screen bg-[#f8fafc] text-slate-800 flex flex-col selection:bg-amber-500 selection:text-white">
+<body id="top" class="min-h-screen bg-gradient-to-b from-slate-100 via-[#f4f7fb] to-slate-100 text-slate-800 flex flex-col selection:bg-amber-500 selection:text-white">
 
-    <header class="bg-white border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 py-3 sm:py-4">
-            <div class="flex flex-col md:flex-row items-center justify-between gap-4">
-                
-                <!-- Left: Exact Andhra Pradesh Government Official Emblem (రాజముద్ర - Raja Mudra) -->
-                <div class="flex items-center justify-center shrink-0">
-                    <a href="https://share.google/faChGk6BSRtLimAW0" target="_blank" rel="noopener noreferrer" class="w-24 h-24 sm:w-28 sm:h-28 flex items-center justify-center p-1 bg-white relative block" title="Government of Andhra Pradesh Official Emblem">
-                        
-                        <img 
-                            id="apOfficialLogoImg"
+    <!-- Top State Accent Strip -->
+    <div class="h-1.5 w-full bg-gradient-to-r from-[#1d5b96] via-[#008c45] to-amber-500"></div>
+
+    <header class="bg-white border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 py-3 sm:py-4 lg:py-5">
+            <div class="flex flex-wrap md:flex-nowrap items-center justify-between gap-y-3 gap-x-2 md:gap-4">
+
+                <!-- Left: Exact Andhra Pradesh Government Emblem (రాజముద్ర - Raja Mudra) -->
+                <div class="order-1 flex items-center justify-center shrink-0">
+                    <a href="#top" class="w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24 flex items-center justify-center p-0.5 sm:p-1 bg-white relative block" title="Government of Andhra Pradesh Emblem">
+
+                        <img
+                            id="apLogoImg"
                             src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Emblem_of_Andhra_Pradesh_before_2014.svg/500px-Emblem_of_Andhra_Pradesh_before_2014.svg.png"
-                            alt="Government of Andhra Pradesh Official Emblem"
+                            alt="Government of Andhra Pradesh Emblem"
                             class="w-full h-full object-contain select-none drop-shadow-sm"
                             referrerpolicy="no-referrer"
                             loading="eager"
@@ -47,7 +59,7 @@
 
                             <circle cx="250" cy="250" r="236" fill="#ffffff" stroke="#008c45" stroke-width="8" />
                             <circle cx="250" cy="250" r="224" fill="none" stroke="#008c45" stroke-width="3" />
-                            
+
                             <!-- Decorative Wave & Bead Garland Ring -->
                             <circle cx="250" cy="250" r="168" fill="none" stroke="#008c45" stroke-width="14" stroke-dasharray="12,6" />
                             <circle cx="250" cy="250" r="156" fill="none" stroke="#008c45" stroke-width="3" stroke-dasharray="4,5" />
@@ -72,7 +84,7 @@
                                 <textPath href="#curveHinTextF" startOffset="50%">आंध्र प्रदेश</textPath>
                             </text>
 
-                            <!-- 36 Dense Golden Sunburst Rays (Exact Match to Original) -->
+                            <!-- 36 Dense Golden Sunburst Rays -->
                             <g stroke="#c69c53" stroke-width="6.5" stroke-linecap="round">
                                 <line x1="250" y1="125" x2="250" y2="175" /><line x1="250" y1="325" x2="250" y2="375" />
                                 <line x1="125" y1="250" x2="175" y2="250" /><line x1="325" y1="250" x2="375" y2="250" />
@@ -111,19 +123,15 @@
 
                             <!-- Detailed Crimson Red Ashoka Lion Capital (Raja Mudra) -->
                             <g transform="translate(195, 326)">
-                                <!-- Abacus Base -->
                                 <rect x="10" y="106" width="90" height="24" rx="4" fill="#d91920" stroke="#ffffff" stroke-width="1.5" />
                                 <rect x="4" y="126" width="102" height="7" rx="3" fill="#d91920" />
-                                <!-- Center Dharma Chakra -->
                                 <circle cx="55" cy="118" r="10" fill="#ffffff" stroke="#d91920" stroke-width="2" />
                                 <circle cx="55" cy="118" r="8" fill="none" stroke="#d91920" stroke-width="1.2" />
                                 <g stroke="#d91920" stroke-width="1">
                                     <line x1="55" y1="110" x2="55" y2="126" /><line x1="47" y1="118" x2="63" y2="118" />
                                     <line x1="49" y1="112" x2="61" y2="124" /><line x1="49" y1="124" x2="61" y2="112" />
                                 </g>
-                                <!-- Left & Right Lions + Center Lion -->
                                 <path d="M18,42 C8,42 4,54 10,68 C16,80 22,94 24,106 L86,106 C88,94 94,80 100,68 C106,54 102,42 92,42 C86,36 78,36 74,42 C72,24 64,16 55,16 C46,16 38,24 36,42 C32,36 24,36 18,42 Z" fill="#d91920" stroke="#ffffff" stroke-width="1.5" />
-                                <!-- Facial / Mane Details in White -->
                                 <circle cx="50" cy="30" r="2" fill="#ffffff" /><circle cx="60" cy="30" r="2" fill="#ffffff" />
                                 <path d="M48,38 Q55,44 62,38" fill="none" stroke="#ffffff" stroke-width="2" />
                                 <path d="M42,52 Q55,62 68,52 M40,64 Q55,74 70,64 M42,76 Q55,86 68,76" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
@@ -138,375 +146,321 @@
                     </a>
                 </div>
 
-                <!-- Center: Official Department Headings & Live Real-Time Clock -->
-                <div class="text-center flex-1">
-                    <p class="text-xs sm:text-sm font-semibold text-slate-600 tracking-wide uppercase">
+                <!-- Center: Department Headings, Academic Year & Live Real-Time Clock -->
+                <div class="order-3 md:order-2 w-full md:w-auto md:flex-1 text-center px-1 sm:px-2 min-w-0">
+                    <p class="text-[10px] sm:text-xs font-bold text-slate-500 tracking-[0.15em] sm:tracking-[0.18em] uppercase">
                         Government of Andhra Pradesh
                     </p>
-                    <h1 class="text-lg sm:text-2xl lg:text-3xl font-extrabold text-[#1d5b96] tracking-tight leading-tight mt-0.5">
+                    <h1 class="text-base sm:text-xl md:text-[22px] lg:text-[26px] font-black text-[#154575] tracking-tight leading-snug mt-0.5">
                         Department of School Education &amp; Samagra Shiksha
                     </h1>
-                    <p class="text-base sm:text-xl lg:text-2xl font-extrabold text-amber-600 tracking-wide mt-1">
+                    <p class="text-sm sm:text-lg md:text-xl font-extrabold text-amber-600 tracking-wide mt-0.5">
                         Ananthapuramu District
                     </p>
-                    
-                    <!-- Official Real-time Digital Clock -->
-                    <div class="inline-flex items-center gap-2 mt-2 px-3.5 py-1 rounded-full bg-slate-100 border border-slate-300 text-slate-700 text-xs font-semibold shadow-inner">
-                        <i data-lucide="clock" class="w-3.5 h-3.5 text-amber-600 animate-pulse"></i>
-                        <span id="liveOfficialClock">Loading Official Time...</span>
+
+                    <!-- Academic Year 2026-27 & Live Date/Time on Same Line -->
+                    <div class="mt-2 sm:mt-2.5 flex flex-wrap items-center justify-center gap-1.5 sm:gap-2">
+                        <div class="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-1 rounded-full bg-[#154575] text-white text-[11px] sm:text-xs font-bold shadow-sm whitespace-nowrap">
+                            <i data-lucide="calendar" class="w-3.5 h-3.5 text-amber-300 shrink-0"></i>
+                            <span>Academic Year 2026-27</span>
+                        </div>
+                        <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 rounded-full bg-slate-100 border border-slate-300 text-slate-700 text-[11px] sm:text-xs font-semibold shadow-inner max-w-full">
+                            <i data-lucide="clock" class="w-3.5 h-3.5 text-amber-600 animate-pulse shrink-0"></i>
+                            <span id="liveClock" class="truncate sm:whitespace-nowrap">Loading Time...</span>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Right Spacer for desktop symmetrical balance -->
-                <div class="hidden md:block w-24 sm:w-28"></div>
+                <!-- Right: Samagra Shiksha Logo -->
+                <div class="order-2 md:order-3 flex items-center justify-center shrink-0">
+                    <a href="#top" class="h-12 sm:h-16 lg:h-20 flex items-center justify-center p-0.5 sm:p-1 bg-white" title="Samagra Shiksha">
+                        <img
+                            src="./ssa-logo.jpeg"
+                            alt="Samagra Shiksha Logo"
+                            class="h-full w-auto max-w-[140px] sm:max-w-[170px] lg:max-w-[210px] object-contain select-none"
+                            onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1A_QTVATXvZ2-p_4J5PAqgaRv5D5etFu0&sz=w400';"
+                        />
+                    </a>
+                </div>
             </div>
         </div>
 
-        <div class="bg-[#1f2937] text-white">
+        <!-- Navigation Bar -->
+        <div class="bg-[#162944] text-white border-t border-slate-700/40">
             <div class="max-w-7xl mx-auto px-4 flex items-center justify-between">
-                <nav class="hidden lg:flex items-center space-x-1 text-xs font-semibold">
-                    <a href="#home" class="px-3.5 py-3 hover:bg-slate-700 transition">Home</a>
-                    <a href="#about" class="px-3.5 py-3 hover:bg-slate-700 transition flex items-center gap-1">About Us</a>
-                    <a href="#portals" class="px-3.5 py-3 hover:bg-slate-700 transition flex items-center gap-1">Applications &amp; Portals</a>
-                    <a href="#statistics" class="px-3.5 py-3 hover:bg-slate-700 transition">Statistics</a>
-                    <a href="#manabadi" class="px-3.5 py-3 hover:bg-slate-700 transition">Manabadi Magazine</a>
-                    <a href="#swarna" class="px-3.5 py-3 hover:bg-slate-700 transition">Swarna Andhra</a>
+                <nav class="hidden md:flex items-center space-x-1 text-xs font-semibold">
+                    <a href="#top" class="px-3.5 py-3 hover:bg-white/10 transition flex items-center gap-1.5">
+                        <i data-lucide="home" class="w-3.5 h-3.5 text-amber-400"></i>
+                        <span>Home</span>
+                    </a>
+                    <a href="#quick-access" class="px-3.5 py-3 hover:bg-white/10 transition flex items-center gap-1.5">
+                        <i data-lucide="zap" class="w-3.5 h-3.5 text-amber-400"></i>
+                        <span>Quick Access</span>
+                    </a>
+                    <a href="#portals" class="px-3.5 py-3 hover:bg-white/10 transition flex items-center gap-1.5">
+                        <i data-lucide="layout-grid" class="w-3.5 h-3.5 text-amber-400"></i>
+                        <span>Portals Directory</span>
+                    </a>
+                    <a href="#footer" class="px-3.5 py-3 hover:bg-white/10 transition flex items-center gap-1.5">
+                        <i data-lucide="mail" class="w-3.5 h-3.5 text-amber-400"></i>
+                        <span>Officer Contact</span>
+                    </a>
                 </nav>
 
                 <!-- Mobile menu toggle -->
-                <div class="lg:hidden py-2">
-                    <button onclick="toggleMobileMenu()" class="p-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800" aria-label="Toggle Navigation">
+                <div class="md:hidden py-2">
+                    <button onclick="toggleMobileMenu()" class="p-1.5 rounded-lg text-slate-200 hover:text-white hover:bg-white/10 flex items-center gap-2 text-xs font-semibold" aria-label="Toggle Navigation">
                         <i data-lucide="menu" class="w-5 h-5"></i>
+                        <span>Menu</span>
                     </button>
                 </div>
 
-                <!-- Auth Controls -->
-                <div class="flex items-center gap-2 py-1.5">
-                    <!-- Add App Button (Admin only) -->
-                    <button id="adminAddBtn" onclick="openAddPortalModal()" class="hidden items-center gap-1 px-3 py-1.5 rounded-md text-xs font-bold bg-amber-500 hover:bg-amber-600 text-slate-950 transition">
-                        <i data-lucide="plus" class="w-3.5 h-3.5"></i>
-                        <span>Add Web App</span>
-                    </button>
-
-                    <!-- Login / Logout Toggle -->
-                    <button id="authBtn" onclick="handleAuthAction()" class="px-4 py-1.5 rounded-md text-xs font-extrabold bg-[#22c55e] hover:bg-emerald-600 text-white shadow transition flex items-center gap-1.5">
-                        <i data-lucide="lock" class="w-3 h-3"></i>
-                        <span id="authBtnText">Officer Login</span>
-                    </button>
+                <!-- Right Status Pill -->
+                <div class="flex items-center gap-2 py-2">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-200 border border-emerald-400/30">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span>APSS Ananthapuramu</span>
+                    </span>
                 </div>
             </div>
         </div>
 
         <!-- Mobile Navigation Menu -->
-        <div id="mobileMenu" class="hidden lg:hidden bg-slate-800 text-slate-200 text-xs font-medium px-4 py-3 space-y-2 border-t border-slate-700">
-            <a href="#home" class="block py-1">Home</a>
-            <a href="#about" class="block py-1">About Department</a>
-            <a href="#portals" class="block py-1">Applications &amp; Portals</a>
-            <a href="#statistics" class="block py-1">District Statistics</a>
-            <a href="#manabadi" class="block py-1">Manabadi Magazine</a>
+        <div id="mobileMenu" class="hidden md:hidden bg-[#1e3557] text-slate-100 text-xs font-medium px-4 py-3 space-y-2 border-t border-slate-700">
+            <a href="#top" onclick="toggleMobileMenu()" class="block py-1.5 hover:text-amber-300">Home</a>
+            <a href="#quick-access" onclick="toggleMobileMenu()" class="block py-1.5 hover:text-amber-300">Quick Access Portals</a>
+            <a href="#portals" onclick="toggleMobileMenu()" class="block py-1.5 hover:text-amber-300">Portals Directory</a>
+            <a href="#footer" onclick="toggleMobileMenu()" class="block py-1.5 hover:text-amber-300">Officer Contact</a>
         </div>
     </header>
 
-    <div class="bg-amber-100 border-b border-amber-300 py-1.5 px-4 text-xs text-amber-900 font-semibold flex items-center overflow-hidden shadow-inner">
-        <span class="shrink-0 bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] mr-3 uppercase tracking-wider animate-pulse flex items-center gap-1">
-            <i data-lucide="bell" class="w-3 h-3"></i> Notice
-        </span>
-        <div class="truncate w-full font-medium" id="tickerNotice">
-            ★ AP Online Academic Portals 2026: Official directory of district applications, student assessments, and administrative monitoring portals for Ananthapuramu District.
+    <!-- Notice Strip -->
+    <div class="bg-amber-50 border-b border-amber-200 py-2 px-3 sm:px-4 text-[11px] sm:text-xs text-amber-950 font-medium flex items-center shadow-inner">
+        <div class="max-w-7xl mx-auto w-full flex items-start sm:items-center gap-2.5">
+            <span class="shrink-0 bg-[#b91c1c] text-white font-black px-2 sm:px-2.5 py-0.5 rounded text-[10px] uppercase tracking-wider flex items-center gap-1 mt-0.5 sm:mt-0">
+                <i data-lucide="bell" class="w-3 h-3"></i> Notice
+            </span>
+            <div class="leading-snug sm:truncate w-full" id="tickerNotice">
+                Samagra Shiksha Ananthapuramu 2026–27: Centralized quick access to UDISE Infrastructure, District/Mandal Profile, Infra Gaps, MBMB Works, Self Defense, School Safety &amp; Mission March portals.
+            </div>
         </div>
     </div>
 
-    <main class="max-w-7xl mx-auto px-4 py-6 w-full space-y-6 flex-1">
+    <main class="max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 py-4 sm:py-6 w-full space-y-5 sm:space-y-6 flex-1">
 
-        <!-- Top Section: Official Quick Links Bar -->
-        <section class="bg-white rounded-xl border border-slate-300 shadow-sm overflow-hidden">
-            <div class="bg-[#84cc16] text-white px-4 py-2.5 flex items-center justify-between font-extrabold text-sm sm:text-base tracking-wide">
-                <div class="flex items-center gap-2">
-                    <i data-lucide="layers" class="w-4 h-4"></i>
+        <!-- Section 1: Quick Access Bar (One-Click Launchpad) -->
+        <section id="quick-access" class="bg-white rounded-2xl border border-slate-200/90 shadow-md overflow-hidden">
+            <div class="bg-gradient-to-r from-[#154575] via-[#1a528a] to-[#1d5b96] text-white px-4 sm:px-5 py-3 sm:py-3.5 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2 sm:gap-2.5 font-extrabold text-sm sm:text-base tracking-wide">
+                    <span class="w-7 h-7 rounded-lg bg-white/15 flex items-center justify-center shrink-0">
+                        <i data-lucide="zap" class="w-4 h-4 text-amber-300"></i>
+                    </span>
                     <span>Quick Access Portals</span>
                 </div>
-                <span id="quickLinksCount" class="text-xs bg-lime-800/40 px-2.5 py-0.5 rounded font-mono font-normal">
-                    0 Applications
+                <span id="quickLinksCount" class="text-[11px] sm:text-xs bg-white/15 border border-white/20 px-2.5 sm:px-3 py-1 rounded-full font-semibold shrink-0">
+                    7 Portals
                 </span>
             </div>
-            <div class="p-3 sm:p-4">
-                <div id="quickLinksGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5">
+            <div class="p-3 sm:p-4 lg:p-5 bg-slate-50/50">
+                <div id="quickLinksGrid" class="flex flex-wrap justify-center gap-2.5 sm:gap-3">
                     <!-- Rendered Dynamically -->
                 </div>
             </div>
         </section>
 
-        <section id="portals" class="bg-white rounded-xl border border-slate-300 shadow-sm p-4 sm:p-6 space-y-5">
-            <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-4 border-b border-slate-200">
-                <div>
-                    <h2 class="text-lg sm:text-xl font-black text-slate-900 flex items-center gap-2">
-                        <i data-lucide="layout-grid" class="w-5 h-5 text-[#1d5b96]"></i>
-                        <span>Web Applications &amp; Monitoring Portals Directory</span>
+        <!-- Section 2: Detailed Portals Directory -->
+        <section id="portals" class="bg-white rounded-2xl border border-slate-200/90 shadow-md p-4 sm:p-5 lg:p-6 space-y-4 sm:space-y-5">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 sm:gap-4 pb-4 border-b border-slate-200">
+                <div class="min-w-0">
+                    <h2 class="text-base sm:text-xl font-black text-[#154575] flex items-center gap-2 sm:gap-2.5">
+                        <span class="w-8 h-8 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+                            <i data-lucide="layout-grid" class="w-4 h-4"></i>
+                        </span>
+                        <span>Ananthapuramu District Monitoring &amp; Information Portals</span>
                     </h2>
-                    <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
-                        Centralized repository of digital tools and education portals for Ananthapuramu District.
+                    <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                        Select any portal score card below and click <strong>Open Portal</strong> to launch in a new tab.
                     </p>
                 </div>
 
                 <!-- Search Input -->
-                <div class="relative w-full sm:w-72">
-                    <i data-lucide="search" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"></i>
-                    <input type="text" id="searchInput" oninput="handleSearch(event)" placeholder="Search portals or tools..." class="w-full pl-9 pr-3 py-2 text-xs sm:text-sm rounded-lg bg-slate-50 border border-slate-300 focus:border-[#1d5b96] focus:bg-white outline-none transition">
+                <div class="relative w-full md:w-72 shrink-0">
+                    <i data-lucide="search" class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                    <input type="text" id="searchInput" oninput="handleSearch(event)" placeholder="Search portals (UDISE, MBMB, Safety...)" class="w-full pl-10 pr-3.5 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 focus:border-[#154575] focus:ring-2 focus:ring-[#154575]/15 focus:bg-white outline-none transition">
                 </div>
             </div>
 
             <!-- Category Filter Tabs -->
-            <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto pb-1 text-xs">
+            <div id="categoryTabs" class="flex flex-wrap items-center gap-2 text-xs">
                 <!-- Rendered Dynamically -->
             </div>
 
             <!-- Portals Cards Grid -->
-            <div id="portalsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div id="portalsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
                 <!-- Rendered Dynamically -->
             </div>
         </section>
     </main>
 
-    <footer class="bg-[#1e293b] text-slate-300 text-xs border-t-4 border-amber-500 mt-auto">
-        <div class="max-w-7xl mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div>
-                <h4 class="font-extrabold text-white text-sm uppercase tracking-wider mb-2">
-                    Department of School Education
+    <!-- Footer -->
+    <footer id="footer" class="bg-[#162944] text-slate-200 text-xs border-t-4 border-amber-500 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 py-7 flex flex-col md:flex-row items-center justify-between gap-6">
+
+            <!-- Left: Department Info -->
+            <div class="text-center md:text-left space-y-1.5 max-w-md">
+                <h4 class="font-extrabold text-white text-sm uppercase tracking-wider flex items-center justify-center md:justify-start gap-2">
+                    <i data-lucide="landmark" class="w-4 h-4 text-amber-400"></i>
+                    <span>Department of School Education</span>
                 </h4>
-                <p class="text-slate-400 leading-relaxed">
+                <p class="text-slate-300 leading-relaxed">
                     Samagra Shiksha, District Project Office, Ananthapuramu, Andhra Pradesh.
                 </p>
-                <p class="mt-2 text-amber-400 font-mono text-[11px]">
-                    Official Digital Hub &bull; All Apps Operational
+                <p class="text-amber-300 font-semibold text-[11px]">
+                    District Portal Directory &bull; Academic Year 2026-27
                 </p>
             </div>
 
-            <div>
-                <h4 class="font-extrabold text-white text-sm uppercase tracking-wider mb-2">
-                    Official Portals
-                </h4>
-                <ul class="space-y-1.5 text-slate-400">
-                    <li><a href="https://cse.ap.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-white flex items-center gap-1"><i data-lucide="chevron-right" class="w-3 h-3"></i> Commissioner of School Education (CSE AP)</a></li>
-                    <li><a href="https://scert.ap.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-white flex items-center gap-1"><i data-lucide="chevron-right" class="w-3 h-3"></i> AP SCERT Academic Materials</a></li>
-                    <li><a href="https://nadunedu.se.ap.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-white flex items-center gap-1"><i data-lucide="chevron-right" class="w-3 h-3"></i> Mana Badi Nadu Nedu Portal</a></li>
-                </ul>
-            </div>
+            <!-- Right: Officer Details + Circular Photo on Right Side -->
+            <div class="w-full md:w-auto flex flex-col-reverse sm:flex-row items-center justify-between gap-4 bg-slate-900/50 border border-slate-700/80 rounded-2xl px-4 sm:px-5 py-4 sm:py-3.5 shadow-lg">
+                <div class="text-center sm:text-right space-y-1 min-w-0">
+                    <span class="inline-block text-[10px] font-bold uppercase tracking-widest text-amber-400">
+                        Portal Coordinator
+                    </span>
+                    <p class="text-sm sm:text-base font-extrabold text-white tracking-tight break-words">
+                        J.Narayanaswamy, APO APSS, Ananthapuramu
+                    </p>
+                    <p class="text-xs text-slate-200 flex flex-wrap items-center justify-center sm:justify-end gap-1.5">
+                        <i data-lucide="mail" class="w-3.5 h-3.5 text-amber-400 shrink-0"></i>
+                        <span class="text-slate-400 font-medium">Mail ID:</span>
+                        <a href="mailto:aposwamy@mail.com" class="text-amber-300 hover:text-amber-200 font-semibold underline decoration-amber-400/50 underline-offset-2 py-0.5">
+                            aposwamy@mail.com
+                        </a>
+                    </p>
+                </div>
 
-            <div class="space-y-2">
-                <h4 class="font-extrabold text-white text-sm uppercase tracking-wider mb-2">
-                    Technical Architecture
-                </h4>
-                <div class="p-3 rounded-lg bg-slate-800/80 border border-slate-700/80">
-                    <p class="text-[11px] uppercase tracking-wider font-semibold text-amber-400 mb-1">
-                        Developed by
-                    </p>
-                    <p class="text-sm font-extrabold text-white">
-                        J. Narayanaswamy
-                    </p>
-                    <p class="text-xs text-slate-300 font-medium mt-0.5">
-                        APO APSS, Ananthapuramu
-                    </p>
+                <!-- Circular Photo on Footer Right Side -->
+                <div class="shrink-0">
+                    <img
+                        src="./my-photo.jpeg"
+                        alt="J.Narayanaswamy, APO APSS, Ananthapuramu"
+                        class="w-20 h-20 sm:w-24 sm:h-24 rounded-full object-cover object-top border-2 border-amber-400 ring-4 ring-slate-800 shadow-xl bg-white"
+                        onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1VFxSodVmbsxtT4VJ2nYAF_NmU85WbOOc&sz=w400';"
+                    />
                 </div>
             </div>
         </div>
 
-        <div class="bg-[#0f172a] py-3 px-4 text-center text-[11px] text-slate-400 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-center max-w-7xl mx-auto">
-            <span>&copy; 2026 Government of Andhra Pradesh. Department of School Education &amp; Samagrashiksha, Ananthapuramu.</span>
+        <div class="bg-[#0e1b2e] border-t border-slate-800 py-3 px-4">
+            <div class="max-w-7xl mx-auto text-center text-[11px] text-slate-400">
+                &copy; 2026 Government of Andhra Pradesh. Department of School Education &amp; Samagra Shiksha, Ananthapuramu.
+            </div>
         </div>
     </footer>
 
-    <!-- Add/Edit Application Modal -->
-    <div id="addPortalModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
-        <div class="bg-white rounded-xl shadow-2xl max-w-lg w-full p-6 text-slate-900 border border-slate-300">
-            <div class="flex items-center justify-between pb-3 border-b border-slate-200">
-                <h3 id="modalFormTitle" class="font-black text-base text-[#1d5b96] flex items-center gap-2">
-                    <i data-lucide="plus-circle" class="w-5 h-5 text-amber-500"></i>
-                    <span>Add New Web Application</span>
-                </h3>
-                <button onclick="closeAddPortalModal()" class="text-slate-400 hover:text-slate-700" aria-label="Close Modal">
-                    <i data-lucide="x" class="w-5 h-5"></i>
-                </button>
-            </div>
-
-            <form id="portalForm" onsubmit="handleFormSubmit(event)" class="space-y-3.5 mt-4 text-xs sm:text-sm">
-                <input type="hidden" id="formPortalId" value="">
-
-                <div>
-                    <label class="block font-bold text-slate-700 mb-1">Application Title *</label>
-                    <input type="text" id="formTitle" required placeholder="e.g., Mandal Mathematics League" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:border-[#1d5b96] outline-none">
-                </div>
-
-                <div>
-                    <label class="block font-bold text-slate-700 mb-1">Target URL (Website Link) *</label>
-                    <input type="text" id="formUrl" required placeholder="https://your-domain.edu.in" class="w-full px-3 py-2 rounded-lg border border-slate-300 font-mono text-xs focus:border-[#1d5b96] outline-none">
-                </div>
-
-                <div>
-                    <label class="block font-bold text-slate-700 mb-1">Description / Subtitle</label>
-                    <input type="text" id="formSubtitle" placeholder="e.g., Daily student quizzes & merit generation" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:border-[#1d5b96] outline-none">
-                </div>
-
-                <div class="grid grid-cols-2 gap-3">
-                    <div>
-                        <label class="block font-bold text-slate-700 mb-1">Category</label>
-                        <select id="formCategory" class="w-full px-3 py-2 rounded-lg border border-slate-300 outline-none">
-                            <option value="Student Practice">Student Practice</option>
-                            <option value="Administrative Dashboards">Administrative Dashboards</option>
-                            <option value="Curriculum & Academics">Curriculum &amp; Academics</option>
-                            <option value="Infrastructure">Infrastructure</option>
-                            <option value="Examination Tools">Examination Tools</option>
-                            <option value="Welfare & Operations">Welfare &amp; Operations</option>
-                        </select>
-                    </div>
-
-                    <div>
-                        <label class="block font-bold text-slate-700 mb-1">Quick Link Color Style</label>
-                        <select id="formColor" class="w-full px-3 py-2 rounded-lg border border-slate-300 outline-none">
-                            <option value="bg-amber-500 hover:bg-amber-600">Orange / Amber</option>
-                            <option value="bg-indigo-600 hover:bg-indigo-700">Indigo / Purple</option>
-                            <option value="bg-pink-600 hover:bg-pink-700">Pink / Magenta</option>
-                            <option value="bg-sky-500 hover:bg-sky-600">Sky Blue</option>
-                            <option value="bg-emerald-600 hover:bg-emerald-700">Emerald Green</option>
-                            <option value="bg-slate-600 hover:bg-slate-700">Slate Grey</option>
-                        </select>
-                    </div>
-                </div>
-
-                <div class="flex justify-end gap-2 pt-3 border-t border-slate-200">
-                    <button type="button" onclick="closeAddPortalModal()" class="px-4 py-2 rounded-lg text-slate-600 hover:bg-slate-100 font-medium">Cancel</button>
-                    <button type="submit" class="px-5 py-2 rounded-lg font-bold bg-[#1d5b96] hover:bg-blue-800 text-white shadow">Save to Directory</button>
-                </div>
-            </form>
-        </div>
-    </div>
-
-    <!-- Officer Passcode Modal -->
-    <div id="loginModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
-        <div class="bg-white rounded-xl shadow-2xl max-w-sm w-full p-6 text-slate-900 border border-slate-300">
-            <div class="flex items-center justify-between pb-3 border-b border-slate-200">
-                <h3 class="font-black text-base text-[#1d5b96] flex items-center gap-2">
-                    <i data-lucide="shield-check" class="w-5 h-5 text-emerald-600"></i>
-                    <span>Officer Authentication</span>
-                </h3>
-                <button onclick="closeLoginModal()" class="text-slate-400 hover:text-slate-700" aria-label="Close Modal">
-                    <i data-lucide="x" class="w-5 h-5"></i>
-                </button>
-            </div>
-
-            <form onsubmit="handleLoginSubmit(event)" class="space-y-4 mt-4 text-xs sm:text-sm">
-                <div>
-                    <label class="block font-bold text-slate-700 mb-1">Administrative Passcode</label>
-                    <input type="password" id="adminPasswordInput" required placeholder="Enter passcode" autocomplete="current-password" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:border-[#1d5b96] outline-none font-mono">
-                    <p class="text-[11px] text-slate-500 mt-1 flex items-center gap-1">
-                        <i data-lucide="shield" class="w-3 h-3 text-slate-400"></i>
-                        <span>Restricted access for authorized departmental officers only.</span>
-                    </p>
-                </div>
-
-                <div id="loginErrorMsg" class="hidden text-xs text-rose-600 font-bold bg-rose-50 border border-rose-200 p-2 rounded">
-                    Incorrect passcode. Please try again.
-                </div>
-
-                <div class="flex justify-end gap-2 pt-2 border-t border-slate-200">
-                    <button type="button" onclick="closeLoginModal()" class="px-4 py-2 rounded-lg text-slate-600 hover:bg-slate-100 font-medium">Cancel</button>
-                    <button type="submit" class="px-5 py-2 rounded-lg font-bold bg-emerald-600 hover:bg-emerald-700 text-white shadow">Authorize</button>
-                </div>
-            </form>
-        </div>
-    </div>
-
     <script>
-        const DEFAULT_PORTALS = [
+        const PORTALS = [
             {
                 id: "portal-1",
-                title: "Self Defence-2026-27",
-                url: "https://rlarp-atp.github.io/Self-defense/",
-                category: "Student Practice",
-                status: "Active Official",
-                colorClass: "bg-amber-500 hover:bg-amber-600",
-                pillBg: "bg-amber-100 text-amber-900"
+                number: "01",
+                title: "UDISE 2026-27 Infrastructure",
+                subtitle: "School-wise infrastructure data entry, verification & monitoring for 2026–27.",
+                url: "https://apssatp.github.io/UDISE-2026-27-Infrastrcuture/",
+                category: "UDISE 2026-27",
+                status: "Active",
+                icon: "building-2",
+                colorClass: "bg-[#154575] hover:bg-[#10365c]",
+                pillBg: "bg-blue-100 text-blue-900"
             },
             {
                 id: "portal-2",
-                title: "Mission March-2027",
-                subtitle: "District  Monitoring Dashboard",
-                url: "https://misssion-march-2027-atp.github.io/SSC/",
-                category: "Administrative Dashboards",
-                dashboardUrl: "https://datastudio.google.com/reporting/8b24e2f9-c5f1-4555-804e-6d6536b26681",
-                status: "Confidential / Secure",
-                colorClass: "bg-indigo-600 hover:bg-indigo-700",
-                pillBg: "bg-indigo-100 text-indigo-900"
+                number: "02",
+                title: "UDISE 2026-27 District / Mandal Profile",
+                subtitle: "Comprehensive District & Mandal level UDISE 2026–27 analytical profiles.",
+                url: "https://apssatp.github.io/UDISE-Profile/",
+                category: "UDISE 2026-27",
+                status: "Active",
+                icon: "map-pin",
+                colorClass: "bg-[#0f766e] hover:bg-[#0d5f59]",
+                pillBg: "bg-teal-100 text-teal-900"
             },
             {
                 id: "portal-3",
-                title: "Academic Calendar & Teacher Diary",
-                subtitle: "Mandal & School Level Schedules & Lesson Plan Archives",
-                url: "https://example.com/academic-calendar",
-                category: "Curriculum & Academics",
-                status: "Verified",
-                colorClass: "bg-pink-600 hover:bg-pink-700",
-                pillBg: "bg-pink-100 text-pink-900"
+                number: "03",
+                title: "UDISE 2026-27 Infrastructure Gaps",
+                subtitle: "Identification and tracking of school infrastructure gaps across mandals.",
+                url: "https://apssatp.github.io/UDISE-Infra-Gaps/",
+                category: "UDISE 2026-27",
+                status: "Active",
+                icon: "bar-chart-3",
+                colorClass: "bg-[#4338ca] hover:bg-[#3730a3]",
+                pillBg: "bg-indigo-100 text-indigo-900"
             },
             {
                 id: "portal-4",
-                title: "School Infrastructure & MBMB On Going Works",
-                subtitle: "Work Cloaser , Bills Uploading & Calling to HM",
+                number: "04",
+                title: "MBMB On Going Works",
+                subtitle: "Mana Badi Mana Bhavishyathu (Phase-2) ongoing civil works & progress monitoring.",
                 url: "https://apssatp.github.io/MBMB-Phase-2/",
-                category: "Infrastructure",
-                status: "Active Official",
-                colorClass: "bg-sky-500 hover:bg-sky-600",
+                category: "Infrastructure & Safety",
+                status: "Active",
+                icon: "hard-hat",
+                colorClass: "bg-[#0369a1] hover:bg-[#075985]",
                 pillBg: "bg-sky-100 text-sky-900"
             },
             {
                 id: "portal-5",
-                title: "Directorate of Govt. Examinations (DGE SSC Tools)",
-                subtitle: "Class 10 Blueprint, Model Papers & Marks Estimation Engine",
-                url: "https://example.com/dge-ssc",
-                category: "Examination Tools",
-                status: "High Priority",
-                colorClass: "bg-slate-600 hover:bg-slate-700",
-                pillBg: "bg-slate-100 text-slate-800"
+                number: "05",
+                title: "Anantapur District Self Defense 2026-27",
+                subtitle: "Rani Lakshmi Bai Atma Raksha Prashikshan — Self Defense training portal 2026–27.",
+                url: "https://apssatp.github.io/Self-Defense-/",
+                category: "District Initiatives",
+                status: "Active",
+                icon: "shield-check",
+                colorClass: "bg-[#b45309] hover:bg-[#92400e]",
+                pillBg: "bg-amber-100 text-amber-900"
             },
             {
                 id: "portal-6",
-                title: "School Games Federation (SGF) District Portal",
-                subtitle: "Sports Meet Entries, Athlete Certificates & Medal Tallies",
-                url: "https://example.com/sgf-sports",
-                category: "Student Practice",
-                status: "Active",
-                colorClass: "bg-emerald-600 hover:bg-emerald-700",
-                pillBg: "bg-emerald-100 text-emerald-900"
+                number: "06",
+                title: "Unsafe Building Dismantled",
+                subtitle: "School Safety portal for reporting & tracking dismantled unsafe school buildings.",
+                url: "https://apssatp.github.io/School-Safety/",
+                category: "Infrastructure & Safety",
+                status: "Login Required",
+                icon: "shield-alert",
+                loginInfo: {
+                    id: "Mandal Code",
+                    password: "Last Two Digits@Safety"
+                },
+                colorClass: "bg-[#b91c1c] hover:bg-[#991b1b]",
+                pillBg: "bg-rose-100 text-rose-900"
             },
             {
                 id: "portal-7",
-                title: "Mid-Day Meal (MDM) Attendance & Menu Audit",
-                subtitle: "Daily Inspection Forms, Diet Schedules & Balance Sheets",
-                url: "https://example.com/mid-day-meal",
-                category: "Welfare & Operations",
-                status: "Operational",
-                colorClass: "bg-amber-600 hover:bg-amber-700",
-                pillBg: "bg-amber-100 text-amber-900"
+                number: "07",
+                title: "Anantapur District Mission March",
+                subtitle: "SSC academic readiness, performance monitoring & Mission March tracking portal.",
+                url: "https://misssion-march-2027-atp.github.io/SSC/",
+                category: "District Initiatives",
+                status: "Active",
+                icon: "award",
+                colorClass: "bg-[#047857] hover:bg-[#065f46]",
+                pillBg: "bg-emerald-100 text-emerald-900"
             }
         ];
 
-        // Persistent Application State
-        let portals = [];
         let selectedCategory = 'All';
         let searchQuery = '';
-        let isAdminLoggedIn = false;
 
-        // Initialize from localStorage safely
+        // Clear any legacy localStorage portal data from previous versions
         try {
-            const savedPortals = localStorage.getItem('cse_html_portals_v1');
-            portals = savedPortals ? JSON.parse(savedPortals) : DEFAULT_PORTALS;
-            isAdminLoggedIn = localStorage.getItem('cse_admin_session') === 'true';
+            localStorage.removeItem('cse_html_portals_v1');
+            localStorage.removeItem('cse_admin_session');
         } catch (e) {
-            console.error('Failed to load portals from storage:', e);
-            portals = DEFAULT_PORTALS;
-            isAdminLoggedIn = false;
+            // Ignore storage errors in restricted contexts
         }
 
-        // Multi-Tier Resilient Logo Fallback Handler (Uses exact MD5 hash /9/9e/)
+        // Multi-Tier Resilient Logo Fallback Handler
         function handleLogoError(img) {
             const fallbacks = [
                 'https://upload.wikimedia.org/wikipedia/commons/9/9e/Emblem_of_Andhra_Pradesh_before_2014.svg',
@@ -526,11 +480,11 @@
         }
 
         // Live Clock (IST)
-        function updateOfficialClock() {
+        function updateClock() {
             const now = new Date();
             const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-            const dayName = days[now.getDay()];
             const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+            const dayName = days[now.getDay()];
             const monthName = months[now.getMonth()];
             const date = String(now.getDate()).padStart(2, '0');
             const year = now.getFullYear();
@@ -539,78 +493,17 @@
             const minutes = String(now.getMinutes()).padStart(2, '0');
             const seconds = String(now.getSeconds()).padStart(2, '0');
             const ampm = hours >= 12 ? 'PM' : 'AM';
-            hours = hours % 12;
-            hours = hours ? hours : 12;
+            hours = hours % 12 || 12;
             const strHours = String(hours).padStart(2, '0');
 
-            const clockEl = document.getElementById('liveOfficialClock');
+            const clockEl = document.getElementById('liveClock');
             if (clockEl) {
                 clockEl.textContent = `${dayName}, ${date} ${monthName} ${year} | ${strHours}:${minutes}:${seconds} ${ampm} IST`;
             }
         }
 
-        // Authentication Handlers
-        function updateAuthUI() {
-            const adminAddBtn = document.getElementById('adminAddBtn');
-            const authBtn = document.getElementById('authBtn');
-            const authBtnText = document.getElementById('authBtnText');
-
-            if (isAdminLoggedIn) {
-                if (adminAddBtn) adminAddBtn.classList.remove('hidden');
-                if (adminAddBtn) adminAddBtn.classList.add('inline-flex');
-                if (authBtn) {
-                    authBtn.className = "px-4 py-1.5 rounded-md text-xs font-extrabold bg-rose-600 hover:bg-rose-700 text-white shadow transition flex items-center gap-1.5";
-                }
-                if (authBtnText) authBtnText.textContent = "Officer Logout";
-            } else {
-                if (adminAddBtn) adminAddBtn.classList.add('hidden');
-                if (adminAddBtn) adminAddBtn.classList.remove('inline-flex');
-                if (authBtn) {
-                    authBtn.className = "px-4 py-1.5 rounded-md text-xs font-extrabold bg-[#22c55e] hover:bg-emerald-600 text-white shadow transition flex items-center gap-1.5";
-                }
-                if (authBtnText) authBtnText.textContent = "Officer Login";
-            }
-        }
-
-        function handleAuthAction() {
-            if (isAdminLoggedIn) {
-                isAdminLoggedIn = false;
-                localStorage.setItem('cse_admin_session', 'false');
-                updateAuthUI();
-                renderPortals();
-            } else {
-                document.getElementById('adminPasswordInput').value = '';
-                document.getElementById('loginErrorMsg').classList.add('hidden');
-                document.getElementById('loginModal').classList.remove('hidden');
-                setTimeout(() => {
-                    document.getElementById('adminPasswordInput').focus();
-                }, 100);
-            }
-        }
-
-        function closeLoginModal() {
-            document.getElementById('loginModal').classList.add('hidden');
-        }
-
-        function handleLoginSubmit(e) {
-            e.preventDefault();
-            const entered = document.getElementById('adminPasswordInput').value;
-            if (entered === 'admin123') {
-                isAdminLoggedIn = true;
-                localStorage.setItem('cse_admin_session', 'true');
-                closeLoginModal();
-                updateAuthUI();
-                renderPortals();
-            } else {
-                document.getElementById('loginErrorMsg').classList.remove('hidden');
-            }
-        }
-
-        // Category Rendering
         function renderCategories() {
-            const rawCategories = portals.map(p => p.category).filter(Boolean);
-            const distinctCategories = ['All', ...Array.from(new Set(rawCategories))];
-
+            const distinctCategories = ['All', ...Array.from(new Set(PORTALS.map(p => p.category)))];
             const tabsContainer = document.getElementById('categoryTabs');
             if (!tabsContainer) return;
 
@@ -618,9 +511,9 @@
                 const isActive = selectedCategory === cat;
                 return `
                     <button onclick="setCategory('${cat}')"
-                            class="px-3 py-1.5 rounded-lg font-bold whitespace-nowrap transition cursor-pointer ${
-                                isActive 
-                                    ? 'bg-[#1d5b96] text-white shadow-sm' 
+                            class="px-3.5 py-1.5 rounded-lg font-bold whitespace-nowrap transition cursor-pointer ${
+                                isActive
+                                    ? 'bg-[#154575] text-white shadow-sm'
                                     : 'bg-slate-100 text-slate-700 hover:bg-slate-200 border border-slate-200'
                             }">
                         ${cat}
@@ -640,38 +533,38 @@
             renderPortals();
         }
 
-        // Quick Links Section Rendering
-        function renderQuickLinksSidebar() {
+        function renderQuickLinks() {
             const container = document.getElementById('quickLinksGrid');
             const countBadge = document.getElementById('quickLinksCount');
-            if (countBadge) countBadge.textContent = `${portals.length} Applications`;
+            if (countBadge) countBadge.textContent = `${PORTALS.length} Portals`;
             if (!container) return;
 
-            container.innerHTML = portals.slice(0, 8).map(portal => `
+            container.innerHTML = PORTALS.map(portal => `
                 <a href="${portal.url}" target="_blank" rel="noopener noreferrer"
-                   class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-white text-xs font-bold shadow-sm transition-all transform hover:-translate-y-0.5 active:translate-y-0 ${portal.colorClass || 'bg-blue-600 hover:bg-blue-700'}">
-                    <div class="flex items-center gap-2 truncate">
-                        <i data-lucide="external-link" class="w-3.5 h-3.5 shrink-0 opacity-80"></i>
-                        <span class="truncate">${portal.title}</span>
+                   class="w-full sm:w-[calc(50%-0.375rem)] lg:w-[calc(25%-0.5625rem)] min-h-[46px] flex items-center justify-between gap-2.5 px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl text-white text-xs font-bold shadow-sm transition-all duration-200 transform hover:-translate-y-0.5 hover:shadow-md active:scale-[0.99] ${portal.colorClass}">
+                    <div class="flex items-center gap-2.5 min-w-0">
+                        <span class="w-6 h-6 rounded-lg bg-white/20 flex items-center justify-center text-[11px] font-black shrink-0">
+                            ${portal.number}
+                        </span>
+                        <span class="leading-snug sm:truncate" title="${portal.title}">${portal.title}</span>
                     </div>
-                    <i data-lucide="chevron-right" class="w-3.5 h-3.5 shrink-0 opacity-70"></i>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4 shrink-0 opacity-85"></i>
                 </a>
             `).join('');
 
             lucide.createIcons();
         }
 
-        // Portal Directory Cards Rendering
         function renderPortals() {
             const grid = document.getElementById('portalsGrid');
             if (!grid) return;
 
-            const filtered = portals.filter(p => {
+            const filtered = PORTALS.filter(p => {
                 const matchesCategory = selectedCategory === 'All' || p.category === selectedCategory;
-                const matchesSearch = !searchQuery || 
-                    (p.title && p.title.toLowerCase().includes(searchQuery)) ||
-                    (p.subtitle && p.subtitle.toLowerCase().includes(searchQuery)) ||
-                    (p.category && p.category.toLowerCase().includes(searchQuery));
+                const matchesSearch = !searchQuery ||
+                    p.title.toLowerCase().includes(searchQuery) ||
+                    p.subtitle.toLowerCase().includes(searchQuery) ||
+                    p.category.toLowerCase().includes(searchQuery);
                 return matchesCategory && matchesSearch;
             });
 
@@ -679,8 +572,8 @@
                 grid.innerHTML = `
                     <div class="col-span-full text-center py-12 text-slate-500">
                         <i data-lucide="info" class="w-10 h-10 mx-auto mb-2 text-slate-400"></i>
-                        <p class="font-bold text-sm">No web applications found.</p>
-                        <p class="text-xs mt-1">Try another keyword or select "All" categories.</p>
+                        <p class="font-bold text-sm">No portals matched your search.</p>
+                        <p class="text-xs mt-1">Clear the search box or select "All" categories.</p>
                     </div>
                 `;
                 lucide.createIcons();
@@ -688,131 +581,68 @@
             }
 
             grid.innerHTML = filtered.map(p => `
-                <div class="rounded-xl border border-slate-200 bg-white hover:border-[#1d5b96] hover:shadow-md transition flex flex-col justify-between overflow-hidden group">
-                    <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="p-4 sm:p-5 space-y-3 block flex-1">
-                        <div class="flex items-start justify-between gap-2">
-                            <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full ${p.pillBg || 'bg-slate-100 text-slate-800'}">
-                                ${p.category}
-                            </span>
-                            <span class="text-[10px] font-mono text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200 font-semibold flex items-center gap-1">
-                                <i data-lucide="check-circle-2" class="w-3 h-3 text-emerald-600"></i>
-                                <span>${p.status || 'Active Official'}</span>
+                <div class="rounded-2xl border border-slate-200/90 bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-[#154575]/40 transition-all duration-200 flex flex-col justify-between overflow-hidden group">
+                    <div class="h-1.5 w-full ${p.colorClass.split(' ')[0]}"></div>
+
+                    <div class="p-4 sm:p-5 space-y-3.5 flex-1">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <div class="flex items-center gap-2 min-w-0">
+                                <span class="w-7 h-7 rounded-lg bg-[#154575]/10 text-[#154575] font-black text-xs flex items-center justify-center shrink-0">
+                                    ${p.number}
+                                </span>
+                                <span class="text-[10px] font-bold px-2.5 py-1 rounded-full ${p.pillBg} truncate">
+                                    ${p.category}
+                                </span>
+                            </div>
+                            <span class="text-[10px] font-semibold px-2.5 py-0.5 rounded-full border shrink-0 ${
+                                p.loginInfo
+                                    ? 'text-amber-800 bg-amber-50 border-amber-200'
+                                    : 'text-emerald-700 bg-emerald-50 border-emerald-200'
+                            } flex items-center gap-1">
+                                <i data-lucide="${p.loginInfo ? 'key-round' : 'check-circle-2'}" class="w-3 h-3"></i>
+                                <span>${p.status}</span>
                             </span>
                         </div>
 
-                        <div>
-                            <h3 class="font-extrabold text-sm sm:text-base text-slate-900 group-hover:text-[#1d5b96] transition flex items-center justify-between gap-1">
-                                <span>${p.title}</span>
-                                <i data-lucide="external-link" class="w-3.5 h-3.5 text-slate-400 group-hover:text-[#1d5b96] opacity-0 group-hover:opacity-100 transition shrink-0"></i>
-                            </h3>
-                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-                                ${p.subtitle || 'District Education Digital Application'}
-                            </p>
+                        <div class="flex items-start gap-3 sm:gap-3.5">
+                            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl ${p.colorClass.split(' ')[0]} text-white flex items-center justify-center shrink-0 shadow-sm">
+                                <i data-lucide="${p.icon}" class="w-5 h-5"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <h3 class="font-extrabold text-sm sm:text-base text-slate-900 group-hover:text-[#154575] transition leading-snug break-words">
+                                    ${p.title}
+                                </h3>
+                                <p class="text-xs text-slate-600 mt-1 leading-relaxed break-words">
+                                    ${p.subtitle}
+                                </p>
+                            </div>
                         </div>
-                    </a>
 
-                    ${isAdminLoggedIn ? `
-                    <div class="bg-slate-50 border-t border-slate-200 px-4 py-2 flex items-center justify-between text-xs">
-                        <span class="text-[11px] font-mono text-slate-500 truncate max-w-[200px]">${p.url}</span>
-                        <div class="flex items-center gap-1">
-                            <button onclick="editPortal('${p.id}')" class="p-1.5 rounded hover:bg-slate-200 text-slate-600 transition" title="Edit portal">
-                                <i data-lucide="edit-3" class="w-3.5 h-3.5"></i>
-                            </button>
-                            <button onclick="deletePortal('${p.id}')" class="p-1.5 rounded hover:bg-rose-100 text-rose-600 transition" title="Delete portal">
-                                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
-                            </button>
+                        ${p.loginInfo ? `
+                        <div class="rounded-xl bg-amber-50/90 border border-amber-200 px-3 sm:px-3.5 py-2.5 text-[11px] text-amber-950 space-y-1.5">
+                            <div class="flex flex-wrap items-center justify-between gap-1.5">
+                                <span class="font-semibold text-amber-800">Login ID:</span>
+                                <code class="font-mono font-bold bg-white px-2 py-0.5 rounded-md border border-amber-200">${p.loginInfo.id}</code>
+                            </div>
+                            <div class="flex flex-wrap items-center justify-between gap-1.5">
+                                <span class="font-semibold text-amber-800">Password:</span>
+                                <code class="font-mono font-bold bg-white px-2 py-0.5 rounded-md border border-amber-200 break-all">${p.loginInfo.password}</code>
+                            </div>
                         </div>
-                    </div>` : ''}
+                        ` : ''}
+                    </div>
+
+                    <div class="px-4 sm:px-5 pb-4 sm:pb-5 pt-1">
+                        <a href="${p.url}" target="_blank" rel="noopener noreferrer"
+                           class="w-full min-h-[44px] inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white shadow-sm transition-all active:scale-[0.99] ${p.colorClass}">
+                            <span>Open Portal</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
                 </div>
             `).join('');
 
             lucide.createIcons();
-        }
-
-        // Modal Controls
-        function openAddPortalModal() {
-            document.getElementById('modalFormTitle').innerHTML = '<i data-lucide="plus-circle" class="w-5 h-5 text-amber-500 mr-2"></i><span>Add New Web Application</span>';
-            document.getElementById('formPortalId').value = '';
-            document.getElementById('formTitle').value = '';
-            document.getElementById('formUrl').value = 'https://';
-            document.getElementById('formSubtitle').value = '';
-            document.getElementById('formCategory').value = 'Student Practice';
-            document.getElementById('formColor').value = 'bg-amber-500 hover:bg-amber-600';
-            document.getElementById('addPortalModal').classList.remove('hidden');
-            lucide.createIcons();
-        }
-
-        function closeAddPortalModal() {
-            document.getElementById('addPortalModal').classList.add('hidden');
-        }
-
-        function editPortal(id) {
-            const p = portals.find(item => item.id === id);
-            if (!p) return;
-
-            document.getElementById('modalFormTitle').innerHTML = '<i data-lucide="edit-3" class="w-5 h-5 text-amber-500 mr-2"></i><span>Edit Web Application</span>';
-            document.getElementById('formPortalId').value = p.id;
-            document.getElementById('formTitle').value = p.title;
-            document.getElementById('formUrl').value = p.url;
-            document.getElementById('formSubtitle').value = p.subtitle || '';
-            document.getElementById('formCategory').value = p.category || 'Student Practice';
-            document.getElementById('formColor').value = p.colorClass || 'bg-indigo-600 hover:bg-indigo-700';
-
-            document.getElementById('addPortalModal').classList.remove('hidden');
-            lucide.createIcons();
-        }
-
-        function handleFormSubmit(e) {
-            e.preventDefault();
-            const id = document.getElementById('formPortalId').value;
-            const title = document.getElementById('formTitle').value.trim();
-            let url = document.getElementById('formUrl').value.trim();
-            const subtitle = document.getElementById('formSubtitle').value.trim();
-            const category = document.getElementById('formCategory').value;
-            const colorClass = document.getElementById('formColor').value;
-
-            if (!title || !url) return;
-
-            if (!/^https?:\/\//i.test(url)) {
-                url = 'https://' + url;
-            }
-
-            if (id) {
-                portals = portals.map(p => p.id === id ? {
-                    ...p,
-                    title,
-                    url,
-                    subtitle,
-                    category,
-                    colorClass
-                } : p);
-            } else {
-                const newPortal = {
-                    id: 'portal-' + Date.now(),
-                    title,
-                    url,
-                    subtitle,
-                    category,
-                    status: 'Active Official',
-                    colorClass,
-                    pillBg: 'bg-blue-100 text-blue-900'
-                };
-                portals.unshift(newPortal);
-            }
-
-            localStorage.setItem('cse_html_portals_v1', JSON.stringify(portals));
-            closeAddPortalModal();
-            renderCategories();
-            renderQuickLinksSidebar();
-            renderPortals();
-        }
-
-        function deletePortal(id) {
-            portals = portals.filter(p => p.id !== id);
-            localStorage.setItem('cse_html_portals_v1', JSON.stringify(portals));
-            renderCategories();
-            renderQuickLinksSidebar();
-            renderPortals();
         }
 
         function toggleMobileMenu() {
@@ -820,13 +650,11 @@
             if (menu) menu.classList.toggle('hidden');
         }
 
-        // Initialize application on page load
         window.addEventListener('DOMContentLoaded', () => {
-            updateOfficialClock();
-            setInterval(updateOfficialClock, 1000);
-            updateAuthUI();
+            updateClock();
+            setInterval(updateClock, 1000);
             renderCategories();
-            renderQuickLinksSidebar();
+            renderQuickLinks();
             renderPortals();
             lucide.createIcons();
         });
