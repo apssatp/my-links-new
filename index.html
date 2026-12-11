@@ -51,6 +51,72 @@
         .ticker-wrapper:active .ticker-track {
             animation-play-state: paused;
         }
+        @property --highlight-angle {
+            syntax: '<angle>';
+            initial-value: 0deg;
+            inherits: false;
+        }
+        @keyframes rotateHighlight {
+            to { --highlight-angle: 360deg; }
+        }
+        @keyframes rotateQuickArrow {
+            0%, 55% { transform: rotate(0deg); }
+            90%, 100% { transform: rotate(360deg); }
+        }
+        .quick-link-highlight {
+            position: relative;
+            border: 3px solid #34d399;
+            box-shadow: 0 0 0 1px #04785726, 0 4px 16px #04785726;
+        }
+        .quick-link-highlight::before {
+            content: '';
+            position: absolute;
+            inset: -3px;
+            border-radius: inherit;
+            padding: 3px;
+            background: conic-gradient(from var(--highlight-angle), #34d399 0deg, #34d399 230deg, #fbbf24 275deg, #fff7cc 305deg, #fbbf24 330deg, #34d399 360deg);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            mask-composite: exclude;
+            pointer-events: none;
+            animation: rotateHighlight 4s linear infinite;
+        }
+        .quick-link-arrow {
+            width: 34px;
+            height: 34px;
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid #fde68a;
+            border-radius: 50%;
+            background: #064e3b;
+            color: #fef3c7;
+            box-shadow: 0 0 0 3px #ffffff12, inset 0 0 8px #fbbf241a;
+            transition: background 200ms, box-shadow 200ms;
+        }
+        .quick-link-arrow svg {
+            width: 18px;
+            height: 18px;
+            stroke-width: 2.5;
+            animation: rotateQuickArrow 4s ease-in-out infinite;
+        }
+        .quick-link-highlight:hover .quick-link-arrow,
+        .quick-link-highlight:focus-visible .quick-link-arrow {
+            background: #065f46;
+            box-shadow: 0 0 0 3px #fbbf2433, 0 0 12px #fbbf2455;
+        }
+        .quick-link-highlight:focus-visible {
+            outline: 3px solid #154575;
+            outline-offset: 4px;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .quick-link-highlight::before,
+            .quick-link-arrow svg {
+                animation: none;
+            }
+        }
     </style>
     <script>
         // Multi-Tier Resilient Logo Fallback Handler (defined before header img loads)
@@ -314,7 +380,7 @@
                     <span>Quick Access Portals</span>
                 </div>
                 <span id="quickLinksCount" class="text-[11px] sm:text-xs bg-white/15 border border-white/20 px-2.5 sm:px-3 py-1 rounded-full font-semibold shrink-0">
-                    8 Portals
+                    9 Portals
                 </span>
             </div>
             <div class="p-3 sm:p-4 lg:p-5 bg-slate-50/50">
@@ -565,6 +631,19 @@
                 icon: "wallet",
                 colorClass: "bg-[#6d28d9] hover:bg-[#5b21b6]",
                 pillBg: "bg-violet-100 text-violet-900"
+            },
+            {
+                id: "portal-9",
+                number: "09",
+                title: "Mission March -2027 Schedule",
+                highlightQuickLink: true,
+                subtitle: "Mission March 2027 schedule.",
+                url: "https://apssatp.github.io/Mission-March-Schedule/",
+                category: "District Initiatives",
+                status: "Active",
+                icon: "calendar",
+                colorClass: "bg-[#047857] hover:bg-[#065f46]",
+                pillBg: "bg-emerald-100 text-emerald-900"
             }
         ];
 
@@ -641,14 +720,18 @@
 
             container.innerHTML = PORTALS.map(portal => `
                 <a href="${portal.url}" target="_blank" rel="noopener noreferrer"
-                   class="w-full sm:w-[calc(50%-0.375rem)] lg:w-[calc(25%-0.5625rem)] min-h-[46px] flex items-center justify-between gap-2.5 px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl text-white text-xs font-bold shadow-sm transition-all duration-200 transform hover:-translate-y-0.5 hover:shadow-md active:scale-[0.99] ${portal.colorClass}">
+                   class="w-full sm:w-[calc(50%-0.375rem)] lg:w-[calc(25%-0.5625rem)] min-h-[46px] flex items-center justify-between gap-2.5 px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl text-white text-xs font-bold shadow-sm transition-all duration-200 transform hover:-translate-y-0.5 hover:shadow-md active:scale-[0.99] ${portal.colorClass} ${portal.highlightQuickLink ? 'quick-link-highlight' : ''}">
                     <div class="flex items-center gap-2.5 min-w-0">
                         <span class="w-6 h-6 rounded-lg bg-white/20 flex items-center justify-center text-[11px] font-black shrink-0">
                             ${portal.number}
                         </span>
-                        <span class="leading-snug sm:truncate" title="${portal.title}">${portal.title}</span>
+                        <span class="leading-snug ${portal.highlightQuickLink ? '' : 'sm:truncate'}" title="${portal.title}">${portal.title}</span>
                     </div>
-                    <i data-lucide="arrow-up-right" class="w-4 h-4 shrink-0 opacity-85"></i>
+                    ${portal.highlightQuickLink ? `
+                    <span class="quick-link-arrow" aria-hidden="true">
+                        <i data-lucide="arrow-up-right"></i>
+                    </span>
+                    ` : '<i data-lucide="arrow-up-right" class="w-4 h-4 shrink-0 opacity-85"></i>'}
                 </a>
             `).join('');
 
