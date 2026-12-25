@@ -117,9 +117,79 @@
             .ems-fire-flash,
             .ems-fire-flash::before,
             .ems-flame-icon,
-            .ems-flash-badge {
+            .ems-flash-badge,
+            .minister-cinematic-card,
+            .minister-cinematic-card::before,
+            .minister-cinematic-card::after,
+            .minister-cinematic-btn::after,
+            .cinematic-crown {
                 animation: none !important;
             }
+        }
+        @keyframes cinematicSpotlight {
+            0%, 100% {
+                box-shadow: 0 10px 28px rgba(15, 23, 42, 0.35), 0 0 18px rgba(245, 158, 11, 0.35);
+            }
+            50% {
+                box-shadow: 0 16px 38px rgba(30, 58, 138, 0.45), 0 0 32px rgba(251, 191, 36, 0.65);
+            }
+        }
+        @keyframes cinemaBeamSweep {
+            0% { transform: translateX(-140%) skewX(-22deg); }
+            45%, 100% { transform: translateX(240%) skewX(-22deg); }
+        }
+        @keyframes crownGleam {
+            0%, 100% { transform: scale(1) rotate(0deg); filter: drop-shadow(0 0 3px rgba(251, 191, 36, 0.5)); }
+            50% { transform: scale(1.12) rotate(-4deg); filter: drop-shadow(0 0 8px rgba(253, 224, 71, 0.95)); }
+        }
+        .minister-cinematic-card {
+            position: relative;
+            background: linear-gradient(135deg, #0b132b 0%, #162447 52%, #1d3b8b 100%);
+            border: 2px solid #f59e0b;
+            animation: cinematicSpotlight 3.2s ease-in-out infinite;
+        }
+        .minister-cinematic-card > * {
+            position: relative;
+            z-index: 2;
+        }
+        .minister-cinematic-card::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            border-radius: inherit;
+            padding: 2px;
+            background: conic-gradient(from var(--highlight-angle), #f59e0b 0deg, #fef08a 80deg, #1e3a8a 180deg, #fde047 260deg, #f59e0b 360deg);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            mask-composite: exclude;
+            pointer-events: none;
+            z-index: 1;
+            animation: rotateHighlight 5s linear infinite;
+        }
+        .minister-cinematic-card::after,
+        .minister-cinematic-btn::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 45%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent 0%, rgba(254, 240, 138, 0.22) 50%, transparent 100%);
+            pointer-events: none;
+            z-index: 3;
+            animation: cinemaBeamSweep 4s ease-in-out infinite;
+        }
+        .minister-cinematic-btn {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #0b132b 0%, #162447 55%, #1d4ed8 100%);
+            border: 2px solid #fbbf24;
+            box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
+        }
+        .cinematic-crown {
+            display: inline-flex;
+            animation: crownGleam 2.4s ease-in-out infinite;
         }
         @keyframes emsFireGlow {
             0%, 100% {
@@ -406,10 +476,10 @@
             <div class="ticker-wrapper" id="tickerNotice" aria-label="Telugu Reports Notification">
                 <div class="ticker-track">
                     <span class="pr-12">
-                        ★ సమగ్ర శిక్ష అనంతపురం జిల్లా (2026–27) — ఈ డాష్‌బోర్డ్‌లో అందుబాటులో ఉన్న రిపోర్ట్స్: ① UDISE 2026-27 మౌలిక సదుపాయాలు (Infrastructure) &bull; ② జిల్లా / మండల ప్రొఫైల్ (District / Mandal Profile) &bull; ③ మౌలిక సదుపాయాల లోటుపాట్లు (Infra Gaps) &bull; ④ MBMB కొనసాగుతున్న పనులు &amp; రిపోర్ట్ డాష్‌బోర్డ్ &bull; ⑤ ఆత్మరక్షణ శిక్షణ (Self Defense 2026-27) &bull; ⑥ ప్రమాదకర భవనాల తొలగింపు (School Safety) &bull; ⑦ మిషన్ మార్చ్ 2027 (Mission March SSC) &bull; ⑧ MBMB Phase-2 అన్‌స్పెంట్ బ్యాలెన్స్ (Unspent Balance) &bull; ⑨ మిషన్ మార్చ్ 2027 షెడ్యూల్ &bull; ⑩ అపార్ డాష్‌బోర్డ్ (APAAR 2026-27) &bull; ⑪ N-CORD అవగాహన కార్యక్రమం (N-CORD Awareness Programme) &bull; ⑫ సమీప పాఠశాలలు (Near By Schools) &bull; ⑬ సమగ్ర శిక్ష EMS (Samagra Shiksha EMS) &bull; ⑭ UDISE ఎన్‌రోల్‌మెంట్ ట్రెండ్ అనాలిసిస్ (UDISE Enrollment Trend Analysis) — సంబంధిత రిపోర్ట్ చూడటానికి Open Portal లేదా Report Dashboard బటన్‌పై క్లిక్ చేయండి.
+                        ★ సమగ్ర శిక్ష అనంతపురం జిల్లా (2026–27) — ఈ డాష్‌బోర్డ్‌లో అందుబాటులో ఉన్న రిపోర్ట్స్: ① మినిస్టర్స్ డాష్‌బోర్డ్ (Minister's Dashboard) &bull; ② UDISE 2026-27 మౌలిక సదుపాయాలు (Infrastructure) &bull; ③ జిల్లా / మండల ప్రొఫైల్ (District / Mandal Profile) &bull; ④ మౌలిక సదుపాయాల లోటుపాట్లు (Infra Gaps) &bull; ⑤ MBMB కొనసాగుతున్న పనులు &amp; రిపోర్ట్ డాష్‌బోర్డ్ &bull; ⑥ ఆత్మరక్షణ శిక్షణ (Self Defense 2026-27) &bull; ⑦ ప్రమాదకర భవనాల తొలగింపు (School Safety) &bull; ⑧ మిషన్ మార్చ్ 2027 (Mission March SSC) &bull; ⑨ MBMB Phase-2 అన్‌స్పెంట్ బ్యాలెన్స్ (Unspent Balance) &bull; ⑩ మిషన్ మార్చ్ 2027 షెడ్యూల్ &bull; ⑪ అపార్ డాష్‌బోర్డ్ (APAAR 2026-27) &bull; ⑫ N-CORD అవగాహన కార్యక్రమం (N-CORD Awareness Programme) &bull; ⑬ సమీప పాఠశాలలు (Near By Schools) &bull; ⑭ సమగ్ర శిక్ష EMS (Samagra Shiksha EMS) &bull; ⑮ UDISE ఎన్‌రోల్‌మెంట్ ట్రెండ్ అనాలిసిస్ (UDISE Enrollment Trend Analysis) — సంబంధిత రిపోర్ట్ చూడటానికి Open Portal లేదా Report Dashboard బటన్‌పై క్లిక్ చేయండి.
                     </span>
                     <span class="pr-12" aria-hidden="true">
-                        ★ సమగ్ర శిక్ష అనంతపురం జిల్లా (2026–27) — ఈ డాష్‌బోర్డ్‌లో అందుబాటులో ఉన్న రిపోర్ట్స్: ① UDISE 2026-27 మౌలిక సదుపాయాలు (Infrastructure) &bull; ② జిల్లా / మండల ప్రొఫైల్ (District / Mandal Profile) &bull; ③ మౌలిక సదుపాయాల లోటుపాట్లు (Infra Gaps) &bull; ④ MBMB కొనసాగుతున్న పనులు &amp; రిపోర్ట్ డాష్‌బోర్డ్ &bull; ⑤ ఆత్మరక్షణ శిక్షణ (Self Defense 2026-27) &bull; ⑥ ప్రమాదకర భవనాల తొలగింపు (School Safety) &bull; ⑦ మిషన్ మార్చ్ 2027 (Mission March SSC) &bull; ⑧ MBMB Phase-2 అన్‌స్పెంట్ బ్యాలెన్స్ (Unspent Balance) &bull; ⑨ మిషన్ మార్చ్ 2027 షెడ్యూల్ &bull; ⑩ అపార్ డాష్‌బోర్డ్ (APAAR 2026-27) &bull; ⑪ N-CORD అవగాహన కార్యక్రమం (N-CORD Awareness Programme) &bull; ⑫ సమీప పాఠశాలలు (Near By Schools) &bull; ⑬ సమగ్ర శిక్ష EMS (Samagra Shiksha EMS) &bull; ⑭ UDISE ఎన్‌రోల్‌మెంట్ ట్రెండ్ అనాలిసిస్ (UDISE Enrollment Trend Analysis) — సంబంధిత రిపోర్ట్ చూడటానికి Open Portal లేదా Report Dashboard బటన్‌పై క్లిక్ చేయండి.
+                        ★ సమగ్ర శిక్ష అనంతపురం జిల్లా (2026–27) — ఈ డాష్‌బోర్డ్‌లో అందుబాటులో ఉన్న రిపోర్ట్స్: ① మినిస్టర్స్ డాష్‌బోర్డ్ (Minister's Dashboard) &bull; ② UDISE 2026-27 మౌలిక సదుపాయాలు (Infrastructure) &bull; ③ జిల్లా / మండల ప్రొఫైల్ (District / Mandal Profile) &bull; ④ మౌలిక సదుపాయాల లోటుపాట్లు (Infra Gaps) &bull; ⑤ MBMB కొనసాగుతున్న పనులు &amp; రిపోర్ట్ డాష్‌బోర్డ్ &bull; ⑥ ఆత్మరక్షణ శిక్షణ (Self Defense 2026-27) &bull; ⑦ ప్రమాదకర భవనాల తొలగింపు (School Safety) &bull; ⑧ మిషన్ మార్చ్ 2027 (Mission March SSC) &bull; ⑨ MBMB Phase-2 అన్‌స్పెంట్ బ్యాలెన్స్ (Unspent Balance) &bull; ⑩ మిషన్ మార్చ్ 2027 షెడ్యూల్ &bull; ⑪ అపార్ డాష్‌బోర్డ్ (APAAR 2026-27) &bull; ⑫ N-CORD అవగాహన కార్యక్రమం (N-CORD Awareness Programme) &bull; ⑬ సమీప పాఠశాలలు (Near By Schools) &bull; ⑭ సమగ్ర శిక్ష EMS (Samagra Shiksha EMS) &bull; ⑮ UDISE ఎన్‌రోల్‌మెంట్ ట్రెండ్ అనాలిసిస్ (UDISE Enrollment Trend Analysis) — సంబంధిత రిపోర్ట్ చూడటానికి Open Portal లేదా Report Dashboard బటన్‌పై క్లిక్ చేయండి.
                     </span>
                 </div>
             </div>
@@ -428,7 +498,7 @@
                     <span>Quick Access Portals</span>
                 </div>
                 <span id="quickLinksCount" class="text-[11px] sm:text-xs bg-white/15 border border-white/20 px-2.5 sm:px-3 py-1 rounded-full font-semibold shrink-0">
-                    14 Portals
+                    15 Portals
                 </span>
             </div>
             <div class="p-3 sm:p-4 lg:p-5 bg-slate-50/50">
@@ -577,8 +647,21 @@
     <script>
         const PORTALS = [
             {
-                id: "portal-1",
+                id: "portal-15",
                 number: "01",
+                title: "Minister's Dashboard",
+                subtitle: "Hon'ble Minister for Education — State School Education executive monitoring portal.",
+                url: "https://dashboard-edu.ap.gov.in/login",
+                category: "District Initiatives",
+                status: "State Portal",
+                icon: "crown",
+                cinematicCard: true,
+                colorClass: "bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500 hover:from-amber-300 hover:via-yellow-200 hover:to-amber-400 text-slate-950",
+                pillBg: "bg-amber-300/20 text-amber-200 border border-amber-400/40"
+            },
+            {
+                id: "portal-1",
+                number: "02",
                 title: "UDISE 2026-27 Infrastructure",
                 subtitle: "School-wise infrastructure data entry, verification & monitoring for 2026–27.",
                 url: "https://apssatp.github.io/UDISE-2026-27-Infrastrcuture/",
@@ -590,7 +673,7 @@
             },
             {
                 id: "portal-2",
-                number: "02",
+                number: "03",
                 title: "UDISE 2026-27 District / Mandal Profile",
                 subtitle: "Comprehensive District & Mandal level UDISE 2026–27 analytical profiles.",
                 url: "https://apssatp.github.io/UDISE-Profile/",
@@ -602,7 +685,7 @@
             },
             {
                 id: "portal-3",
-                number: "03",
+                number: "04",
                 title: "UDISE 2026-27 Infrastructure Gaps",
                 subtitle: "Identification and tracking of school infrastructure gaps across mandals.",
                 url: "https://apssatp.github.io/UDISE-Infra-Gaps/",
@@ -614,7 +697,7 @@
             },
             {
                 id: "portal-4",
-                number: "04",
+                number: "05",
                 title: "MBMB On Going Works",
                 subtitle: "Mana Badi Mana Bhavishyathu (Phase-2) ongoing civil works & progress monitoring.",
                 url: "https://apssatp.github.io/MBMB-Phase-2/",
@@ -628,7 +711,7 @@
             },
             {
                 id: "portal-5",
-                number: "05",
+                number: "06",
                 title: "Anantapur District Self Defense 2026-27",
                 subtitle: "Rani Lakshmi Bai Atma Raksha Prashikshan — Self Defense training portal 2026–27.",
                 url: "https://apssatp.github.io/Self-Defense-/",
@@ -640,7 +723,7 @@
             },
             {
                 id: "portal-6",
-                number: "06",
+                number: "07",
                 title: "Unsafe Building Dismantled",
                 subtitle: "School Safety portal for reporting & tracking dismantled unsafe school buildings.",
                 url: "https://apssatp.github.io/School-Safety/",
@@ -656,7 +739,7 @@
             },
             {
                 id: "portal-7",
-                number: "07",
+                number: "08",
                 title: "Anantapur District Mission March",
                 subtitle: "SSC academic readiness, performance monitoring & Mission March tracking portal.",
                 url: "https://misssion-march-2027-atp.github.io/SSC/",
@@ -668,7 +751,7 @@
             },
             {
                 id: "portal-8",
-                number: "08",
+                number: "09",
                 title: "MBMB Phase-2 Unspent Balance",
                 subtitle: "Mana Badi Mana Bhavishyathu (Phase-2) all components unspent balance & financial status.",
                 url: "https://apssatp.github.io/MBMB-All-Components/",
@@ -680,7 +763,7 @@
             },
             {
                 id: "portal-9",
-                number: "09",
+                number: "10",
                 title: "Mission March -2027 Schedule",
                 highlightQuickLink: true,
                 subtitle: "Mission March 2027 schedule.",
@@ -693,7 +776,7 @@
             },
             {
                 id: "portal-10",
-                number: "10",
+                number: "11",
                 title: "APAAR Dashboard",
                 subtitle: "APAAR ID 2026–27 student generation, verification & UDISE progress dashboard.",
                 url: "https://apssatp.github.io/APAAR-2026-27/",
@@ -705,7 +788,7 @@
             },
             {
                 id: "portal-11",
-                number: "11",
+                number: "12",
                 title: "N-CORD Awareness Programme",
                 subtitle: "District-level N-CORD awareness programme activities, monitoring & reporting portal.",
                 url: "https://n-cord-atp.github.io/Awareness-/",
@@ -717,7 +800,7 @@
             },
             {
                 id: "portal-12",
-                number: "12",
+                number: "13",
                 title: "Near By Schools",
                 subtitle: "Nearby schools locator & GIS mapping directory across Ananthapuramu District.",
                 url: "https://apssatp.github.io/Near-by-School/",
@@ -729,7 +812,7 @@
             },
             {
                 id: "portal-13",
-                number: "13",
+                number: "14",
                 title: "Samagra Shiksha EMS",
                 subtitle: "Samagra Shiksha Employee Management System (EMS) portal & district monitoring.",
                 url: "https://apssatp.github.io/EMS/",
@@ -742,7 +825,7 @@
             },
             {
                 id: "portal-14",
-                number: "14",
+                number: "15",
                 title: "UDISE Enrollment Trend Analysis",
                 subtitle: "Multi-year UDISE student enrollment trend analysis & comparison dashboard.",
                 url: "https://apssatp.github.io/UDISE-trend-Analysis/",
@@ -837,20 +920,25 @@
 
             container.innerHTML = PORTALS.map(portal => `
                 <a href="${portal.url}" target="_blank" rel="noopener noreferrer"
-                   class="w-full sm:w-[calc(50%-0.375rem)] lg:w-[calc(25%-0.5625rem)] min-h-[46px] flex items-center justify-between gap-2 px-3 sm:px-3.5 py-2.5 sm:py-3 rounded-xl text-white text-xs font-bold shadow-sm transition-all duration-200 transform hover:-translate-y-0.5 hover:shadow-md active:scale-[0.99] ${portal.colorClass} ${portal.highlightQuickLink ? 'quick-link-highlight' : ''} ${portal.fireFlash ? 'ems-fire-flash' : ''}">
+                   class="w-full sm:w-[calc(50%-0.375rem)] lg:w-[calc(25%-0.5625rem)] min-h-[46px] flex items-center justify-between gap-2 px-3 sm:px-3.5 py-2.5 sm:py-3 rounded-xl text-white text-xs font-bold shadow-sm transition-all duration-200 transform hover:-translate-y-0.5 hover:shadow-md active:scale-[0.99] ${portal.cinematicCard ? 'minister-cinematic-btn' : portal.colorClass} ${portal.highlightQuickLink ? 'quick-link-highlight' : ''} ${portal.fireFlash ? 'ems-fire-flash' : ''}">
                     <div class="flex items-center gap-2 min-w-0">
-                        <span class="w-7 h-7 rounded-lg bg-white/20 flex items-center justify-center shrink-0">
-                            <i data-lucide="${portal.icon}" class="w-4 h-4"></i>
+                        <span class="w-7 h-7 rounded-lg ${portal.cinematicCard ? 'bg-amber-400/25 text-amber-300' : 'bg-white/20'} flex items-center justify-center shrink-0">
+                            <i data-lucide="${portal.icon}" class="w-4 h-4 ${portal.cinematicCard ? 'cinematic-crown' : ''}"></i>
                         </span>
-                        <span class="text-[10px] font-black bg-black/20 px-1.5 py-0.5 rounded text-white/95 shrink-0">
+                        <span class="text-[10px] font-black ${portal.cinematicCard ? 'bg-amber-400/25 text-amber-200' : 'bg-black/20 text-white/95'} px-1.5 py-0.5 rounded shrink-0">
                             ${portal.number}
                         </span>
-                        <span class="leading-snug ${portal.highlightQuickLink || portal.fireFlash ? '' : 'sm:truncate'}" title="${portal.title}">${portal.title}</span>
+                        <span class="leading-snug ${portal.highlightQuickLink || portal.fireFlash || portal.cinematicCard ? '' : 'sm:truncate'}" title="${portal.title}">${portal.title}</span>
                     </div>
                     ${portal.fireFlash ? `
                     <span class="ems-flash-badge inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-yellow-300 text-red-950 text-[10px] font-black uppercase tracking-wider shrink-0 shadow">
                         <span class="ems-flame-icon"><i data-lucide="flame" class="w-3 h-3 fill-red-600 text-red-700"></i></span>
                         <span>FLASH</span>
+                    </span>
+                    ` : portal.cinematicCard ? `
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[10px] font-black uppercase tracking-wider shrink-0 shadow">
+                        <span>STATE</span>
+                        <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
                     </span>
                     ` : portal.highlightQuickLink ? `
                     <span class="quick-link-arrow" aria-hidden="true">
@@ -889,13 +977,13 @@
             }
 
             grid.innerHTML = filtered.map(p => `
-                <div class="rounded-2xl border border-slate-200/90 bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-[#154575]/40 transition-all duration-200 flex flex-col justify-between overflow-hidden group ${p.fireFlash ? 'ems-fire-flash' : ''}">
-                    <div class="h-1.5 w-full ${p.fireFlash ? 'bg-gradient-to-r from-[#dc2626] via-[#f97316] to-[#facc15]' : p.colorClass.split(' ')[0]}"></div>
+                <div class="rounded-2xl border border-slate-200/90 ${p.cinematicCard ? 'minister-cinematic-card text-white' : 'bg-white'} shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-[#154575]/40 transition-all duration-200 flex flex-col justify-between overflow-hidden group ${p.fireFlash ? 'ems-fire-flash' : ''}">
+                    <div class="h-1.5 w-full ${p.cinematicCard ? 'bg-gradient-to-r from-amber-500 via-yellow-300 to-amber-500' : p.fireFlash ? 'bg-gradient-to-r from-[#dc2626] via-[#f97316] to-[#facc15]' : p.colorClass.split(' ')[0]}"></div>
 
                     <div class="p-4 sm:p-5 space-y-3.5 flex-1">
                         <div class="flex flex-wrap items-center justify-between gap-2">
                             <div class="flex items-center gap-2 min-w-0">
-                                <span class="w-7 h-7 rounded-lg ${p.fireFlash ? 'bg-orange-100 text-orange-800' : 'bg-[#154575]/10 text-[#154575]'} font-black text-xs flex items-center justify-center shrink-0">
+                                <span class="w-7 h-7 rounded-lg ${p.cinematicCard ? 'bg-amber-400/20 text-amber-300 border border-amber-400/40' : p.fireFlash ? 'bg-orange-100 text-orange-800' : 'bg-[#154575]/10 text-[#154575]'} font-black text-xs flex items-center justify-center shrink-0">
                                     ${p.number}
                                 </span>
                                 <span class="text-[10px] font-bold px-2.5 py-1 rounded-full ${p.pillBg} truncate">
@@ -906,6 +994,11 @@
                             <span class="ems-flash-badge inline-flex items-center gap-1 text-[10px] font-black px-2.5 py-0.5 rounded-full bg-gradient-to-r from-red-600 to-amber-500 text-white shadow-sm shrink-0 uppercase tracking-wider">
                                 <span class="ems-flame-icon"><i data-lucide="flame" class="w-3 h-3 fill-yellow-200 text-yellow-100"></i></span>
                                 <span>FLASH</span>
+                            </span>
+                            ` : p.cinematicCard ? `
+                            <span class="inline-flex items-center gap-1 text-[10px] font-black px-2.5 py-0.5 rounded-full bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-950 shadow-sm shrink-0 uppercase tracking-wider">
+                                <span class="cinematic-crown"><i data-lucide="sparkles" class="w-3 h-3"></i></span>
+                                <span>${p.status}</span>
                             </span>
                             ` : `
                             <span class="text-[10px] font-semibold px-2.5 py-0.5 rounded-full border shrink-0 ${
@@ -920,14 +1013,14 @@
                         </div>
 
                         <div class="flex items-start gap-3 sm:gap-3.5">
-                            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl ${p.fireFlash ? 'bg-gradient-to-br from-[#dc2626] via-[#ea580c] to-[#d97706]' : p.colorClass.split(' ')[0]} text-white flex items-center justify-center shrink-0 shadow-sm">
-                                <i data-lucide="${p.icon}" class="w-5 h-5"></i>
+                            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl ${p.cinematicCard ? 'bg-gradient-to-br from-amber-400 via-yellow-300 to-amber-500 text-slate-950 shadow-lg' : p.fireFlash ? 'bg-gradient-to-br from-[#dc2626] via-[#ea580c] to-[#d97706] text-white shadow-sm' : p.colorClass.split(' ')[0] + ' text-white shadow-sm'} flex items-center justify-center shrink-0">
+                                <i data-lucide="${p.icon}" class="w-5 h-5 ${p.cinematicCard ? 'cinematic-crown' : ''}"></i>
                             </div>
                             <div class="min-w-0">
-                                <h3 class="font-extrabold text-sm sm:text-base text-slate-900 group-hover:text-[#154575] transition leading-snug break-words">
+                                <h3 class="font-extrabold text-sm sm:text-base ${p.cinematicCard ? 'text-white group-hover:text-amber-300' : 'text-slate-900 group-hover:text-[#154575]'} transition leading-snug break-words">
                                     ${p.title}
                                 </h3>
-                                <p class="text-xs text-slate-600 mt-1 leading-relaxed break-words">
+                                <p class="text-xs ${p.cinematicCard ? 'text-amber-100/85' : 'text-slate-600'} mt-1 leading-relaxed break-words">
                                     ${p.subtitle}
                                 </p>
                             </div>
@@ -963,7 +1056,7 @@
                         </div>
                         ` : `
                         <a href="${p.url}" target="_blank" rel="noopener noreferrer"
-                           class="w-full min-h-[44px] inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white shadow-sm transition-all active:scale-[0.99] ${p.colorClass}">
+                           class="w-full min-h-[44px] inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold ${p.cinematicCard ? 'text-slate-950' : 'text-white'} shadow-sm transition-all active:scale-[0.99] ${p.colorClass}">
                             <span>Open Portal</span>
                             <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                         </a>
